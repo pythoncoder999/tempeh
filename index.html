@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Homemade Tempeh – 1.5 lbs Soybeans</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.5;
+      color: #222;
+      background: #fafafa;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.3em;
+    }
+    .meta {
+      color: #555;
+      margin-bottom: 1.5em;
+    }
+    h2 {
+      margin-top: 2em;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 0.3em;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin: 0.8em 0;
+      padding: 0.6em 0.8em;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    label {
+      cursor: pointer;
+      flex: 1;
+    }
+    .time {
+      font-weight: 600;
+      color: #2a7a2a;
+    }
+    .tips {
+      background: #eef7ee;
+      padding: 1em 1.2em;
+      border-radius: 8px;
+      margin-top: 2em;
+    }
+    .done {
+      text-decoration: line-through;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Simple Homemade Tempeh</h1>
+  <p class="meta">
+    <strong>From 1.5 lbs (24 oz / ~680 g) dried soybeans</strong><br>
+    Yield: ~2.5–3 lbs finished tempeh<br>
+    Active time: ~2–2.5 hours &nbsp;|&nbsp; Total time: 2–3 days
+  </p>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li><input type="checkbox" id="ing1"><label for="ing1">1.5 lbs (24 oz / ~680 g) dried soybeans</label></li>
+    <li><input type="checkbox" id="ing2"><label for="ing2">3–4 Tbsp white / apple cider / rice vinegar</label></li>
+    <li><input type="checkbox" id="ing3"><label for="ing3">1½ tsp tempeh starter (Rhizopus oligosporus)</label></li>
+    <li><input type="checkbox" id="ing4"><label for="ing4">Water for soaking & cooking</label></li>
+  </ul>
+
+  <h2>Steps</h2>
+  <ul>
+    <li>
+      <input type="checkbox" id="step1">
+      <label for="step1">
+        <strong>1. Soak soybeans</strong> – <span class="time">12–18 hours</span><br>
+        Rinse beans. Cover with plenty of water (at least 3 inches above). Soak until doubled. Drain & rinse.
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step2">
+      <label for="step2">
+        <strong>2. Dehull (if whole beans)</strong> – <span class="time">15–30 min</span><br>
+        Cover with water. Rub/massage firmly so skins loosen and beans split. Skim skins. Rinse well. (Skip if using split beans.)
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step3">
+      <label for="step3">
+        <strong>3. Cook soybeans</strong> – <span class="time">45–60 min</span><br>
+        Cover with fresh water. Bring to boil, skim foam. Simmer 40–50 min until tender but firm. Add vinegar in the last 10–15 min. Drain well.
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step4">
+      <label for="step4">
+        <strong>4. Dry & cool</strong> – <span class="time">20–40 min</span><br>
+        Spread on clean towel/tray. Pat dry until surface is mostly dry. Cool to ≤ 95°F / 35°C.
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step5">
+      <label for="step5">
+        <strong>5. Inoculate</strong> – <span class="time">5–10 min</span><br>
+        Put cooled beans in a clean bowl. Sprinkle starter evenly. Mix very thoroughly so every bean is coated.
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step6">
+      <label for="step6">
+        <strong>6. Pack for fermentation</strong> – <span class="time">10–15 min</span><br>
+        Divide into perforated plastic bags (or banana leaves). Flatten to ½–1 inch thick. Poke many air holes if needed.
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step7">
+      <label for="step7">
+        <strong>7. Incubate / ferment</strong> – <span class="time">24–48 hours</span><br>
+        Keep at steady 85–90°F (29–32°C). White mycelium appears after ~12 h. Ready when firmly bound into a solid white cake (usually 24–36 h).
+      </label>
+    </li>
+    <li>
+      <input type="checkbox" id="step8">
+      <label for="step8">
+        <strong>8. Finish & store</strong><br>
+        Refrigerate (5–7 days) or freeze (up to 3 months). Steam or cook before eating if desired.
+      </label>
+    </li>
+  </ul>
+
+  <div class="tips">
+    <strong>Tips for success</strong><br>
+    • Cleanliness is key.<br>
+    • Beans must not be too wet when inoculated.<br>
+    • Temperature control is the most important factor.<br>
+    • Discard if it smells bad (ammonia/rotten) or looks slimy/pink/green.
+  </div>
+
+  <script>
+    // Optional: strike through text when checked
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', function() {
+        const label = this.nextElementSibling;
+        if (this.checked) {
+          label.classList.add('done');
+        } else {
+          label.classList.remove('done');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
